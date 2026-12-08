@@ -18,7 +18,7 @@ The audio file can be converted into various source code formats, which must the
 * [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language))
 * [C/C++](https://en.wikipedia.org/wiki/C%2B%2B) & Header compatible
 * [ASM/tASM/MASM](https://en.wikiversity.org/wiki/Assembly_language)
-* RCDATA Resource file
+* [RCDATA](https://learn.microsoft.com/en-us/windows/win32/menurc/rcdata-resource) Resource file
 
 <br>
 
