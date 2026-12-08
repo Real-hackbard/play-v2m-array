@@ -32,7 +32,7 @@ Classic V2M libraries (DLL / Lib): Within the demoscene, compact V2M replay DLLs
 
 ```Fixing error messages```. 
 
-If a message stating that ```"MagicV2mEngine.dll"``` is missing appears when you launch a program, it is usually because the file has been moved to quarantine by Windows Defender or your antivirus software. Check the protection history of your security software—provided that you trust the program in question.
+If a message stating that ```"MagicV2mEngine.dll"``` is missing appears when you launch a program, it is usually because the file has been moved to quarantine by [Windows Defender](https://en.wikipedia.org/wiki/Microsoft_Defender_Antivirus) or your antivirus software. Check the protection history of your security software—provided that you trust the program in question.
 
 <br>
 
