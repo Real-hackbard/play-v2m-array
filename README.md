@@ -26,7 +26,7 @@ The audio file can be converted into various source code formats, which must the
 
 <br><br>
 
-To play V2M files (the music format used by the legendary V2 software synthesizer from the demoscene group Farbrausch) in Delphi, the best approach is to use an existing DLL wrapper or a native Object Pascal port. Since the original V2 engine was written in C++ and x86 assembly, integrating a precompiled library is the most reliable method.
+To play V2M files (the music format used by the legendary V2 software synthesizer from the demoscene group [Farbrausch](https://demozoo.org/groups/211/)) in Delphi, the best approach is to use an existing DLL wrapper or a native Object Pascal port. Since the original V2 engine was written in C++ and x86 assembly, integrating a precompiled library is the most reliable method.
 
 Classic V2M libraries (DLL / Lib): Within the demoscene, compact V2M replay DLLs (such as MagicV2mEngine.dll or libv2m) are in circulation; these provide simple `stdcall` or `cdecl` exports. In Delphi, these can be integrated using the `external 'v2mplayer.dll'` syntax.
 
