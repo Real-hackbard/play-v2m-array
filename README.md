@@ -30,6 +30,10 @@ To play V2M files (the music format used by the legendary V2 software synthesize
 
 Classic V2M libraries (DLL / Lib): Within the demoscene, compact V2M replay DLLs (such as MagicV2mEngine.dll or libv2m) are in circulation; these provide simple `stdcall` or `cdecl` exports. In Delphi, these can be integrated using the `external 'v2mplayer.dll'` syntax.
 
+```Fixing error messages```. 
+
+If a message stating that "MagicV2mEngine.dll" is missing appears when you launch a program, it is usually because the file has been moved to quarantine by Windows Defender or your antivirus software. Check the protection history of your security software—provided that you trust the program in question.
+
 <br>
 
 # :speech_balloon: MagicV2mEngine.dll
