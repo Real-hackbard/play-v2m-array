@@ -41,7 +41,7 @@ MagicV2mEngine.dll is a dynamic-link library (DLL) for Windows used for playing 
 
 Frequent false positives. Because this library has historically been used very often in keygens and cracking tools, many antivirus programs classify it—as a blanket rule—as a potentially unwanted program ([PUP](https://learn.microsoft.com/en-us/answers/questions/3308526/pups-deiected-what-are-pups)) or a Trojan.
 
-### Driver function Content:
+### :wrench: Driver function Content:
 ```
 V2mPlayFile
 V2mPlayStream
@@ -55,7 +55,7 @@ V2mIsPlay
 
 <br>
 
-### Delphi
+### :wrench: Delphi
 ```pascal
 procedure V2mPlayFile(FName:Pchar; AuRepeat:Bool); stdcall; external 'MagicV2mEngine.dll' name 'V2mPlayFile';
 procedure V2mPlayStream(VData:Pchar; AuRepeat:Bool); stdcall; external 'MagicV2mEngine.dll' name 'V2mPlayStream';
@@ -69,7 +69,7 @@ function  V2mIsPlay:Bool; stdcall; external 'MagicV2mEngine.dll' name 'V2mIsPlay
 
 <br>
 
-### VC++
+### :wrench: VC++
 ```cpp
 typedef void(_stdcall *V2MPLAYFILE)(LPSTR,bool);
 typedef void(_stdcall *V2MPLAYSTREAM)(const unsigned char*,bool);
@@ -115,7 +115,7 @@ ExitProcess(0);
 
 <br>
 
-### C#
+### :wrench: C#
 ```C#
 using System.Runtime.InteropServices;
 using System.Reflection;
@@ -160,7 +160,7 @@ V2mPlayFile("test.v2m", true);
 
 <br>
 
-### VB
+### :wrench: VB
 ```vb
 Public Declare Sub V2mPlayFile Lib "MagicV2mEngine.dll" (ByVal FileName As String, ByVal AuRepeat As Boolean)
 Public Declare Sub V2mPlayStream Lib "MagicV2mEngine.dll" (ByVal VData As Long, ByVal AuRepeat As Boolean)
