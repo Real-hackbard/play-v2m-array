@@ -33,7 +33,7 @@ Classic V2M libraries (DLL / Lib): Within the demoscene, compact V2M replay DLLs
 <br>
 
 # :speech_balloon: MagicV2mEngine.dll
-MagicV2mEngine.dll is a dynamic-link library (DLL) for Windows used for playing back V2M audio files (chiptune synthesizer music). It is based on the well-known V2 software synthesizer, which is frequently used for background music in intros as well as in small indie or retro-style programs.
+MagicV2mEngine.dll is a dynamic-link library (DLL) for Windows used for playing back V2M audio files (chiptune synthesizer music). It is based on the well-known V2 software synthesizer, which is frequently used for background music in intros as well as in small indie or retro-style programs. It is often integrated into languages ​​such as Delphi, Lazarus, MASM32 (assembler), or AutoHotkey to create lightweight music players.
 
 ### Driver function Content
 ```
