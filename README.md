@@ -17,7 +17,7 @@ The audio file can be converted into various source code formats, which must the
 ### :speech_balloon: Source-Codes:
 * Pascal
 * C/C++ & Header compatible
-* ASM/tASM
+* ASM/tASM/MASM
 * Resource file
 
 <br>
