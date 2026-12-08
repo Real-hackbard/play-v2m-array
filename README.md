@@ -18,7 +18,7 @@ The audio file can be converted into various source code formats, which must the
 * Pascal
 * C/C++ & Header compatible
 * ASM/tASM/MASM
-* Resource file
+* RCDATA Resource file
 
 <br>
 
