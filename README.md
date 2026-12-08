@@ -15,8 +15,8 @@ This is an example of how V2M files are converted into array data and played bac
 The audio file can be converted into various source code formats, which must then be implemented into the project following conversion. The library allows developers to play extremely small music files in the .v2m format directly from system memory or a resource file. According to signature analyses (e.g., using [PEiD](https://peid.de.uptodown.com/windows)), the DLL was originally compiled with [Borland Delphi 7](https://winworldpc.com/product/delphi/70).
 
 ### :wrench: Source-Codes:
-* Pascal
-* C/C++ & Header compatible
+* [Pascal](https://en.wikipedia.org/wiki/Pascal_(programming_language))
+* [C/C++](https://en.wikipedia.org/wiki/C%2B%2B) & Header compatible
 * ASM/tASM/MASM
 * RCDATA Resource file
 
