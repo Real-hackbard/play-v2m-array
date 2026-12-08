@@ -37,7 +37,7 @@ If a message stating that ```"MagicV2mEngine.dll"``` is missing appears when you
 <br>
 
 # :speech_balloon: MagicV2mEngine.dll content:
-MagicV2mEngine.dll is a dynamic-link library (DLL) for Windows used for playing back V2M audio files (chiptune synthesizer music). It is based on the well-known V2 software synthesizer, which is frequently used for background music in intros as well as in small indie or retro-style programs. It is often integrated into languages ​​such as Delphi, [Lazarus](https://en.wikipedia.org/wiki/Lazarus_(software)), [MASM32](https://en.wikipedia.org/wiki/Microsoft_Macro_Assembler) (assembler), or AutoHotkey to create lightweight music players.
+MagicV2mEngine.dll is a dynamic-link library (DLL) for Windows used for playing back V2M audio files (chiptune synthesizer music). It is based on the well-known V2 software synthesizer, which is frequently used for background music in intros as well as in small indie or retro-style programs. It is often integrated into languages ​​such as [Delphi](https://en.wikipedia.org/wiki/Delphi_(software)), [Lazarus](https://en.wikipedia.org/wiki/Lazarus_(software)), [MASM32](https://en.wikipedia.org/wiki/Microsoft_Macro_Assembler) (assembler), or AutoHotkey to create lightweight music players.
 
 Frequent false positives. Because this library has historically been used very often in keygens and cracking tools, many antivirus programs classify it—as a blanket rule—as a potentially unwanted program ([PUP](https://learn.microsoft.com/en-us/answers/questions/3308526/pups-deiected-what-are-pups)) or a Trojan.
 
