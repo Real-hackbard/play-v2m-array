@@ -170,8 +170,13 @@ Public Declare Function V2mIsPlay Lib "MagicV2mEngine.dll" () As Boolean
 
 <br>
 
-# Online player:
+# :speech_balloon: Online player:
 Browser-based testing without compilation: The WebAssembly port [webV2M](https://bitbucket.org/wothke/webV2M/src/master/) is a suitable tool for quickly checking V2M files—in advance—to verify their version and playability.
 
-* https://www.wothke.ch/webV2M/
+* https://www.wothke.ch/webV2M/  
+
+This is a JavaScript/WebAudio plugin of "V2 by farbrausch" (see https://www.kvraudio.com/product/v2-by-farbrausch) used to play music from .v2m files.
+
+This plugin is designed to work with my generic WebAudio ScriptProcessor music player (see separate project) but the API exposed by the lib can be used in any JavaScript program (it should look familiar to anyone that has ever done some sort of music player plugin).
+
 * https://chiptune.app/browse/Farbrausch%20V2
