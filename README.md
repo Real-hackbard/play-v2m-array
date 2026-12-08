@@ -180,3 +180,5 @@ This is a JavaScript/WebAudio plugin of "V2 by farbrausch" (see https://www.kvra
 This plugin is designed to work with my generic WebAudio ScriptProcessor music player (see separate project) but the API exposed by the lib can be used in any JavaScript program (it should look familiar to anyone that has ever done some sort of music player plugin).
 
 * https://chiptune.app/browse/Farbrausch%20V2
+
+Chip Player JS is a free, browser-based music player for chiptune and video game music, developed by [Matt Montag](https://www.mattmontag.com/music/chip-player-js). The web app uses JavaScript and WebAssembly to emulate classic sound chips from retro consoles and home computers directly within the browser, without the need for any additional plugins.
