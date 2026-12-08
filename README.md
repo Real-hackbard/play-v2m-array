@@ -10,6 +10,25 @@
 
 </br>
 
+This is an example of how V2M files are converted into array data and played back directly from the code via the audio device.
+
+The audio file can be converted into various source code formats, which must then be implemented into the project following conversion.
+
+### :speech_balloon: Source-Codes:
+* Pascal
+* C/C++ & Header compatible
+* ASM/tASM
+* Resource file
+
+<br>
+
+<img width="500" height="646" alt="V2m" src="https://github.com/user-attachments/assets/c67ed280-c0c4-464e-bcfe-ddae502e8e4a" />
+
+<br><br>
+
+To play V2M files (the music format used by the legendary V2 software synthesizer from the demoscene group Farbrausch) in Delphi, the best approach is to use an existing DLL wrapper or a native Object Pascal port. Since the original V2 engine was written in C++ and x86 assembly, integrating a precompiled library is the most reliable method.
+
+Classic V2M libraries (DLL / Lib): Within the demoscene, compact V2M replay DLLs (such as v2mplayer.dll or libv2m) are in circulation; these provide simple `stdcall` or `cdecl` exports. In Delphi, these can be integrated using the `external 'v2mplayer.dll'` syntax.
 
 
 
