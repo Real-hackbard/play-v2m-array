@@ -37,7 +37,7 @@ MagicV2mEngine.dll is a dynamic-link library (DLL) for Windows used for playing 
 
 Frequent false positives. Because this library has historically been used very often in keygens and cracking tools, many antivirus programs classify it—as a blanket rule—as a potentially unwanted program (PUP) or a Trojan.
 
-### Driver function Content
+### Driver function Content:
 ```
 V2mPlayFile
 V2mPlayStream
@@ -168,4 +168,10 @@ Public Declare Function V2mTotalTime Lib "MagicV2mEngine.dll" () As Long
 Public Declare Function V2mIsPlay Lib "MagicV2mEngine.dll" () As Boolean
 ```
 
+<br>
 
+# Online player:
+Browser-based testing without compilation: The WebAssembly port [webV2M](https://bitbucket.org/wothke/webV2M/src/master/) is a suitable tool for quickly checking V2M files—in advance—to verify their version and playability.
+
+* https://www.wothke.ch/webV2M/
+* https://chiptune.app/browse/Farbrausch%20V2
